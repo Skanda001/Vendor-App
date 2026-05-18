@@ -1,0 +1,26 @@
+{% extends 'myapp/base.html' %}
+{% block body %}
+
+<div class="ml-10 mt-10 font-bold text-xl">
+    Orders Received
+</div>
+
+<div class="shadow-lg p-10 m-5">
+    <div class="flex font-bold border-b pb-2">
+        <div class="w-1/4">Product</div>
+        <div class="w-1/4">Buyer</div>
+        <div class="w-1/4">Amount</div>
+        <div class="w-1/4">Date</div>
+    </div>
+
+    {% for order in orders %}
+    <div class="flex py-4 border-b">
+        <div class="w-1/4">{{ order.product.name }}</div>
+        <div class="w-1/4">{{ order.user.username }}</div>
+        <div class="w-1/4">{{ order.amount }}</div>
+        <div class="w-1/4">{{ order.created_on }}</div>
+    </div>
+    {% endfor %}
+</div>
+
+{% endblock %}

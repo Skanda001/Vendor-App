@@ -1,0 +1,76 @@
+{% extends 'myapp/base.html' %}
+
+{% block body %}
+<div class="flex p-10">
+    <div >
+        <img src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wCEABsbGxscGx4hIR4qLSgtKj04MzM4PV1CR0JHQl2NWGdYWGdYjX2Xe3N7l33gsJycsOD/2c7Z//////////////8BGxsbGxwbHiEhHiotKC0qPTgzMzg9XUJHQkdCXY1YZ1hYZ1iNfZd7c3uXfeCwnJyw4P/Zztn////////////////CABEIANMAsQMBIgACEQEDEQH/xAAaAAEAAwEBAQAAAAAAAAAAAAAABAUGAQMC/9oACAEBAAAAANKAAAc6AOeAPfoHOgYyWHz3UudOdOOqbyuKDiTbZrQyugUNdbXPMZs+gj5jXjnaij6F/ZviJ2X9KKqWOhMxfetLed68Mz8TOQpek+zHbFzMX8LFb2ci5TV+FZ9WvnnNh6MbsjMX0mLKMZrM173HxRy7Kj1XcbsudzF9JFbA+/u7GWuaDVeuN2LuYvZQzlrm9j0R87O97XG7IzF9JGZvMzr+j5yVuuMbsnMzfSRR+tVo5IqY3jbzsbsjMX0keWS1OU13sh5bYZHZsbsXcxeyQoFrmXPbTZe8sWO2RBzgS9NnoN/P5W0F5aZJdWwHOnI9JDWF36gFf6+FkR/Kac6cdBQV8uTFvo9Z8fHtKgzY0qHYWjnVB7UU6ZK+6mVD+ldYSInlY3o54e0X2h2Xn4/Xy+PPwp77k71OdePnKHIqXyLLie/30DOeFvLhwbSHCl+lXM9ZEC793OuYpf0GkrnPj1i+k2J8e8y2Dw8Pfwi2FVLci+rwsu1V17nHTnTnRzoAAAAH/8QAFAEBAAAAAAAAAAAAAAAAAAAAAP/aAAoCAhADEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAP/EAD4QAAEDAgIDDQYFBAMBAAAAAAECAwQABRESITFRBhATFBUgIjI0QXKCkiM1QlJUcxYwYXGBNkChsVCRsuH/2gAIAQEAAT8A/wCAJCQSogAaya45C+rZ9YrjkL6tn11xyF9Wz6xXHIX1bPrrjkL6tn1ihLiK0CSz6x/YfuQKlPv3aYGmup8AoWBz6lNfh5f1Ir8POfUivw859SK/Dzn1IpdgeCSUPoJqzTXG3uKPHRqR+XiNoob97l8DGDKeu7VjiZGS+rW5SXHC+4gskISBlcx61Lu9zCyOIj0Krli5/Ro9C6F4uf0aPQuoVynPyENuxAEHWQCKQ44XnUKZIQkDKvHrVe4pZfTKRqc/91ClCXGbd79S/F+Tc7XKmPh1tYIy1yBP2t1arc/CLpdWNO8ohKSpRwSBiSe4Uc92uWxJPpQKSkJASkYAAADYBz5cdMqO4yrvGg7DVokGJLUw7oCzgf0Xz7vOchtIS1oW5SGr08kOBT5CtRz0Y172v+uuLXza/wCuuLXza/664tfNr/rowLw90Fhw+JdW23CCgknFxWs763G2xi44hA2qIFG5wE65SKRcYC9UpukqSsBSVBQ2g479ztJkrL7BAc700Il6ToHDeuuLXza/66s9xefWWHzmOGKVczdF14vhVULsUT7KKddbZbW64rBCRpNC/wAUrwLTgTSVJWlKkkFJGII5kiSxFb4R5eA/yakXqXIVkjJLf+V03Zp75zukI8dDc8nvk0vc98kml225wjna9TRqJfVghEoecU24h1CVoWFJOojmWTt/kXzN0PXi+FVQuxRPsoq9trcgHJ8CwpW9bW1tQWEL14b8yW3DZLi/KnaaaZl3eQVrVoGtXcmosNiIjK0j91d5qRdYMbQXM6tiKO6LZF/7XSN0Lfxxj/CqjT4srQ070vkOg1OtrEwE4ZHfnFMPyrRJLbg6PxIpp1DzaHG1YpUMQd+ye8PIvmbouvF8KqhdiifZRvJhxUuZww2FbcvMlOuXWeEN9THKio7DcZlLSNCEjWf9mrhdHZa+LRccn+V1EsOpUpfkTSLdAQMBGRTlrgua2APDoqZZXWMXYyisD11a7sXSGJB6fwLq4QkzWCNTg0oNWSWpl8xHNS/8L37J7w8i+Zui68XwqqF2KJ9lHNur/AQXdq+gKsDGCHZB8CavsstNIYTrcqzQAwyH1jpuc29wQ0RKa1E9OrZLMuIhSj009FdXpksTEPo+Pp0w6H2WnR8aAd6ye8PIvmbouvF8KqhdiifZRzd0SsERUeM1bUBuBGG1GNThxq8FruLqW61c2U0H4z7Z70GrA7g++1tRV/QDDaXsdqyrzW9v9FKG9ZPeHkXzN0PXi+BVQuxRPso5u6IaYh/RdQSDBifZTR9lftP1XOWoIQtR1BJJqwdtWdjJq+9g/d0VY+wfu4resnvDyL5m6HrxfCqoXYon2Uc2/NZ4iHPkXVleDkFKO9tRFX1ktykPj4/9pqJITKjtvJ7xpGw828ygxDKPje0VYGMjDr/z1uhe7Ox5zVuaLMGOjvyZvVQqye8PIvmbouvF8KqhdiifZRzX2UvsuNK1LSRVsfMCatl7QFHIupkVEuOtlX8HYaiyX7TJW26g5fjRTEhmSgLaWFDflzo8NGLisVdyBrNITJvE3Mv/AOITXso7PclttH/QFICrrc8TqJxP6IG/ZPeHkXzN0XXi+FVQlJMKJpGhlNYjaKxG0ViNorEbRWIq828ujjLQ6YHTq03QLCYz6sFakLqXCYmIyujSNShrFOWqfDXnYJV+rdcrXRrQs+tFcoXeToQV+RFRrJJeOeSrJTDDMZrI2AhAq6XIyyI7GlvH1mrZBEJjTpdXpXWI2isyRpKgBVk7f5F8yfBROZCCcq0nFKqNhm7Wq5Bm7Wq5Bm7Wq5Bm7Wq5Cm7WqhWeWxKadU4gBB3rjZs5L0X+W6iXiTEPAvoK0j1imLnBf1PhJ2L0UlSVDFKgR+hxpTjaOutKfEQKfvEFnUsuq2Ip+ZOuiwyhBy/IirdakQ8HF4LepxJW2tIUUkpIB2E0bDN+ZquQZu1qrbbBCzLWoKdP5siHGlDB5oGnrANbL/ro2GbtapNhmHWtoUxYGU6XnSumWGWEZGmwkflXCcYLaF8HnzKqHLRMYS6nQdSk7DSp+FyEHgvPzJT/ABeO69lzZBUCXx1gu5MmCyn+wv8A2dj7lQnV2yWhLp9i8hNOf1KP4/8AFXK4vMvIixRi6qnnb1BAeddDiKjvoksNvI1KFXT3fJ8NWxa2rPKWg4KSpdRZN3nMkNOpThrWaiXC6ScYyCnhe901EmTmbjxOUvPU1y5qfSzEQUI73aXLuVvlMtyXg6lVXae7EyNMj2q6ccvUJhbrrqV/7RUSevkxyW+rOUqNMrvc1syGnghPcirXPM1pYcADqOdf+zMfcqXC45bWMo9qhlBRVrWty5xSs1OVxW9okOA5CUmrrPiKgrbQ6ha3KtLS2oDQXrOKqunu+T4age45nnqwdid+/Vk7dL8Bp/8AqRHiRUuQ6/czEVJLDINTmYjEllDDpX86scavoKJsaTVxuUNyCtDbmdblNILlgdw7nc1QWYjkXOue40Ua0Z6s6ImLy46nthz86RFYlJSl5GYA0lIQlKU6kgAfsKTAiIf4dLWDmJNPsMyEZHWwsU1aYDSwsNbzrSH21NuDFKtYpEOM0wthCMG16xjUeMzFQUMoypJxpiFGjLW40jBStek0YUYyBJKPa7cak2+JKIU630too2qAUJQWNAq7PrYaQDGQ6ydeanZVsEVxEaOsOuACrUwtiC2lYwJJVS7PAWrNwNNMtsNhtpASkdw5777cdpTrhwSKjTGJYWWVE5eaTgCdgqLNjzM/AknLUadHlLWhoklG/wAdjiXxTE8LvPuRYSA84gJGbDEJppxDzaHEdVQxH5N9eK1sREVCxt12VGUegvoVcZ7kDgiGQtC6dkoairk60BGYVHuWeG7KebyIRXLExaC8iBi1UOa3NjLdCNWIUirM+y9w/BRks4ZKsPaZVO3d1by2okYu5ag3QyHzHeZLbtSnxGvy3SCcpo3l9lxIlQi2g1fSF25pQ1F4UxIai2uO65qDQrlmVk4biPsKjyG5LKHW9R5xIAJJwAGJNJflPz3JjLBdIXU9c59SH34xay6MQkingLnasw65RnHjRS5i3oEeGNKw5Tq0Wy3p6GbIAmgbpKhrdLrTLGRRyoFWLskutzuqX5KsPaZfgpmbOnvO8TDTSRrUaiocRfMrjudYKsVU6UDdH09WdNX/ACCE3tL1TvcEHxirjjyPbaQi6Lgj28YMFmrOwY7DiS60sFetBx50lpT7DjSV5M4wzVAgpgtLQF5ipWJNSWEyWHGValioEMwm1t8NnBVjTVoaamcZC9AWVBFSYzcphTLmo01ZVgcG5MWpn5BUG3mEh5HDZwurfbxA4XB3PnwqBbeJOOrD2fOK5FU28Vxpi2QaZtCGJTb7bx6NSLQ1JluPrcOC/goWPM6C9KW4gVOhiZHQxnyALBriTSoSYrnSSEAY1yG5gWxOXwPyVGjtRWUtNjQP+S//xAAUEQEAAAAAAAAAAAAAAAAAAABw/9oACAECAQE/ACj/xAAUEQEAAAAAAAAAAAAAAAAAAABw/9oACAEDAQE/ACj/2Q==">
+    </div>
+    <div class="pl-10">
+        <div class="text-4xl mb-4">{{ product.name }}</div>
+        <div class="mb-4">{{ product.description }}</div>
+        <div class="mb-4 text-green-700 font-bold">${{ product.price }}</div>
+        <div>
+            <button id="checkout-button" class="bg-green-500 text-white px-4 py-2 rounded-sm">BUY</button>
+        </div>
+
+        <div id="myemail" hidden>
+            {{ request.user.email }}
+        </div>
+    </div>
+</div>
+
+<script src="https://checkout.razorpay.com/v1/checkout.js"></script>
+
+<script type="text/javascript">
+var checkoutButton = document.getElementById('checkout-button')
+
+checkoutButton.addEventListener('click', function(){
+    console.log('Button clicked')
+
+    var email = document.getElementById('myemail').textContent.trim()
+
+    if(email.length == 0){
+        alert('Please enter your email address')
+        return
+    }
+
+    fetch("{% url 'api_checkout_session' id=product.id %}", {
+        method: 'POST',
+        headers: {
+            'Content-Type': 'application/json',
+            'X-CSRFToken': '{{ csrf_token }}'
+        },
+        body: JSON.stringify({'email': email})
+    })
+    .then(function(response){
+        return response.json()
+    })
+    .then(function(session){
+
+        var options = {
+            "key": "{{ razorpay_publishable_key }}",
+            "amount": session.amount,
+            "currency": session.currency,
+            "name": "{{ product.name }}",
+            "description": "{{ product.description }}",
+            "order_id": session.order_id,
+            "prefill": {
+                "email": email
+            },
+            "handler": function(response){
+                window.location.href = "/success/?order_id=" + response.razorpay_order_id
+            }
+        }
+
+        var rzp1 = new Razorpay(options)
+        rzp1.open()
+    })
+    .catch(function(error){
+        console.error('Error:', error)
+    })
+    
+})
+</script>
+
+
+{% endblock %}
